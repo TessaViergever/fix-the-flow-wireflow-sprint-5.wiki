@@ -18,6 +18,24 @@ _De Wireflow opdracht is done als_
 ***
 
 ## Analyseren 🔍
+<br>
+Nieuwe userstory bedacht:
+<br>
+<br>
+❔ "Als buurtbewoner van Amsterdam Oost wil ik gericht informatie kunnen zoeken over het verzorgen van een specifieke plant, zodat ik niet zelf op zoek hoef in de alfabetische plantenlijst en daarmee mijn tijd verspil".
+
+<br>
+<br>
+✅ Een zoekfunctie waarin een buurtbewoner van Amsterdam Oost een specifieke plantennaam kan invoeren en op basis hiervan resultaten (verzorg informatie over desbetreffende plant) krijgt. Dit scheelt de bezoeker tijd omdat deze sneller de benodigde informatie gevonden heeft.
+<br>
+<br>
+
+* wie is de gebruiker? : Alle buurtbenwoners van Amsterdam Oost
+* wat wil de gebruiker bereiken? : sneller de specifieke (planten) informatie vinden waar deze naar opzoek is
+* user goal? : informatie vinden over het verzorgen van een specifieke plant
+
+
+
 ## Ontwerpen ✏️
 ## Bouwen 🛠
 ## Integreren ⚙

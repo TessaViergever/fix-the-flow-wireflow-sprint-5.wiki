@@ -16,3 +16,9 @@ _De Wireflow opdracht is done als_
  _...De opdracht is gedocumenteerd in de Readme van de deeltaak_
 
 ***
+
+## Analyseren 🔍
+## Ontwerpen ✏️
+## Bouwen 🛠
+## Integreren ⚙
+## Testen 🩺

@@ -37,6 +37,10 @@ Nieuwe userstory bedacht:
 
 
 ## Ontwerpen ✏️
+
+* mobile first
+* entree scherm: pas onderaan staat zoekfunctie: deze meer naar boven (iig op mobiele versie?)
+
 ## Bouwen 🛠
 ## Integreren ⚙
 ## Testen 🩺

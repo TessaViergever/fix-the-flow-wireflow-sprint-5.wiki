@@ -13,7 +13,7 @@ _De Wireflow opdracht is done als_
  _✔Er is een Wireflow getekend met alle mogelijke output (states en/of schermen)_<br>
  _✔Alle states hebben een nummer, titel en beschrijving_<br>
  _✔De User Flow en de interactie zijn goed weergegeven_<br>
- _...De opdracht is gedocumenteerd in de Readme van de deeltaak_
+ _✔De opdracht is gedocumenteerd in de Readme van de deeltaak_
 
 ***
 

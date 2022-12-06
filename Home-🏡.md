@@ -40,7 +40,23 @@ Nieuwe userstory bedacht:
 
 * mobile first
 * entree scherm: pas onderaan staat zoekfunctie: deze meer naar boven (iig op mobiele versie?)
+<br>
+Mijn eerste schets:
+<br>
+<img width="600" alt="eerste schets wireflow" src="https://user-images.githubusercontent.com/112861180/205866253-7fe622e8-997a-4216-80e9-6dded2fb2b2b.jpeg">
 
-## Bouwen 🛠
-## Integreren ⚙
-## Testen 🩺
+Mijn tweede schets:
+<br>
+<img width="600" alt="tweede schets wireflow" src="https://user-images.githubusercontent.com/112861180/205866285-a12ce81d-8303-4322-9739-1b8475e50017.jpeg">
+
+Mijn derde schets:
+<br>
+<img width="600" alt="derde schets wireflow" src="https://user-images.githubusercontent.com/112861180/205866342-5f44e54b-6739-4264-b336-b35e3c84dee1.jpeg">
+
+Final product:
+<br>
+<img width="600" alt="finished wireflow" src="https://user-images.githubusercontent.com/112861180/205866374-b49af00a-3950-4250-921b-6012b5fddd2a.jpeg">
+
+
+
+
